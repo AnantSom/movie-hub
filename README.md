@@ -39,7 +39,7 @@ This project requires an API key from The Movie Database (TMDB).
     ```
 2.  Navigate to the project directory:
     ```sh
-    cd movie-app
+    cd movie-hub
     ```
 3.  Install NPM packages:
     ```sh
